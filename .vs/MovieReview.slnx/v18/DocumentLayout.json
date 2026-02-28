@@ -1,0 +1,486 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\vivex\\Desktop\\deneme\\MovieReview\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FB1836B8-CE68-0A5B-E872-7F9BFDB77BD8}|MovieReview.csproj|c:\\users\\vivex\\desktop\\deneme\\moviereview\\dtos\\commentdtos\\commentrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB1836B8-CE68-0A5B-E872-7F9BFDB77BD8}|MovieReview.csproj|solutionrelative:dtos\\commentdtos\\commentrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB1836B8-CE68-0A5B-E872-7F9BFDB77BD8}|MovieReview.csproj|c:\\users\\vivex\\desktop\\deneme\\moviereview\\controllers\\commentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB1836B8-CE68-0A5B-E872-7F9BFDB77BD8}|MovieReview.csproj|solutionrelative:controllers\\commentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB1836B8-CE68-0A5B-E872-7F9BFDB77BD8}|MovieReview.csproj|c:\\users\\vivex\\desktop\\deneme\\moviereview\\controllers\\moviecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB1836B8-CE68-0A5B-E872-7F9BFDB77BD8}|MovieReview.csproj|solutionrelative:controllers\\moviecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB1836B8-CE68-0A5B-E872-7F9BFDB77BD8}|MovieReview.csproj|c:\\users\\vivex\\desktop\\deneme\\moviereview\\interfaces\\icommentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB1836B8-CE68-0A5B-E872-7F9BFDB77BD8}|MovieReview.csproj|solutionrelative:interfaces\\icommentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB1836B8-CE68-0A5B-E872-7F9BFDB77BD8}|MovieReview.csproj|c:\\users\\vivex\\desktop\\deneme\\moviereview\\mappers\\commentmapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB1836B8-CE68-0A5B-E872-7F9BFDB77BD8}|MovieReview.csproj|solutionrelative:mappers\\commentmapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB1836B8-CE68-0A5B-E872-7F9BFDB77BD8}|MovieReview.csproj|c:\\users\\vivex\\desktop\\deneme\\moviereview\\models\\movie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB1836B8-CE68-0A5B-E872-7F9BFDB77BD8}|MovieReview.csproj|solutionrelative:models\\movie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB1836B8-CE68-0A5B-E872-7F9BFDB77BD8}|MovieReview.csproj|c:\\users\\vivex\\desktop\\deneme\\moviereview\\models\\comment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB1836B8-CE68-0A5B-E872-7F9BFDB77BD8}|MovieReview.csproj|solutionrelative:models\\comment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB1836B8-CE68-0A5B-E872-7F9BFDB77BD8}|MovieReview.csproj|c:\\users\\vivex\\desktop\\deneme\\moviereview\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{FB1836B8-CE68-0A5B-E872-7F9BFDB77BD8}|MovieReview.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB1836B8-CE68-0A5B-E872-7F9BFDB77BD8}|MovieReview.csproj|c:\\users\\vivex\\desktop\\deneme\\moviereview\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB1836B8-CE68-0A5B-E872-7F9BFDB77BD8}|MovieReview.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB1836B8-CE68-0A5B-E872-7F9BFDB77BD8}|MovieReview.csproj|c:\\users\\vivex\\desktop\\deneme\\moviereview\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB1836B8-CE68-0A5B-E872-7F9BFDB77BD8}|MovieReview.csproj|solutionrelative:data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB1836B8-CE68-0A5B-E872-7F9BFDB77BD8}|MovieReview.csproj|c:\\users\\vivex\\desktop\\deneme\\moviereview\\frontend\\movie-review-ui\\src\\api\\api.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{FB1836B8-CE68-0A5B-E872-7F9BFDB77BD8}|MovieReview.csproj|solutionrelative:frontend\\movie-review-ui\\src\\api\\api.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB1836B8-CE68-0A5B-E872-7F9BFDB77BD8}|MovieReview.csproj|c:\\users\\vivex\\desktop\\deneme\\moviereview\\frontend\\movie-review-ui\\vite.config.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{FB1836B8-CE68-0A5B-E872-7F9BFDB77BD8}|MovieReview.csproj|solutionrelative:frontend\\movie-review-ui\\vite.config.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB1836B8-CE68-0A5B-E872-7F9BFDB77BD8}|MovieReview.csproj|c:\\users\\vivex\\desktop\\deneme\\moviereview\\frontend\\movie-review-ui\\src\\main.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{FB1836B8-CE68-0A5B-E872-7F9BFDB77BD8}|MovieReview.csproj|solutionrelative:frontend\\movie-review-ui\\src\\main.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB1836B8-CE68-0A5B-E872-7F9BFDB77BD8}|MovieReview.csproj|c:\\users\\vivex\\desktop\\deneme\\moviereview\\frontend\\movie-review-ui\\src\\app.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{FB1836B8-CE68-0A5B-E872-7F9BFDB77BD8}|MovieReview.csproj|solutionrelative:frontend\\movie-review-ui\\src\\app.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB1836B8-CE68-0A5B-E872-7F9BFDB77BD8}|MovieReview.csproj|c:\\users\\vivex\\desktop\\deneme\\moviereview\\frontend\\movie-review-ui\\src\\pages\\moviedetailspage.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{FB1836B8-CE68-0A5B-E872-7F9BFDB77BD8}|MovieReview.csproj|solutionrelative:frontend\\movie-review-ui\\src\\pages\\moviedetailspage.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB1836B8-CE68-0A5B-E872-7F9BFDB77BD8}|MovieReview.csproj|c:\\users\\vivex\\desktop\\deneme\\moviereview\\repositories\\commentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB1836B8-CE68-0A5B-E872-7F9BFDB77BD8}|MovieReview.csproj|solutionrelative:repositories\\commentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB1836B8-CE68-0A5B-E872-7F9BFDB77BD8}|MovieReview.csproj|c:\\users\\vivex\\desktop\\deneme\\moviereview\\repositories\\movierepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB1836B8-CE68-0A5B-E872-7F9BFDB77BD8}|MovieReview.csproj|solutionrelative:repositories\\movierepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB1836B8-CE68-0A5B-E872-7F9BFDB77BD8}|MovieReview.csproj|c:\\users\\vivex\\desktop\\deneme\\moviereview\\frontend\\movie-review-ui\\src\\ui\\commentdialog.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{FB1836B8-CE68-0A5B-E872-7F9BFDB77BD8}|MovieReview.csproj|solutionrelative:frontend\\movie-review-ui\\src\\ui\\commentdialog.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB1836B8-CE68-0A5B-E872-7F9BFDB77BD8}|MovieReview.csproj|c:\\users\\vivex\\desktop\\deneme\\moviereview\\frontend\\movie-review-ui\\src\\pages\\moviespage.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{FB1836B8-CE68-0A5B-E872-7F9BFDB77BD8}|MovieReview.csproj|solutionrelative:frontend\\movie-review-ui\\src\\pages\\moviespage.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB1836B8-CE68-0A5B-E872-7F9BFDB77BD8}|MovieReview.csproj|c:\\users\\vivex\\desktop\\deneme\\moviereview\\frontend\\movie-review-ui\\src\\ui\\cinematicbackground.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{FB1836B8-CE68-0A5B-E872-7F9BFDB77BD8}|MovieReview.csproj|solutionrelative:frontend\\movie-review-ui\\src\\ui\\cinematicbackground.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB1836B8-CE68-0A5B-E872-7F9BFDB77BD8}|MovieReview.csproj|c:\\users\\vivex\\desktop\\deneme\\moviereview\\frontend\\movie-review-ui\\src\\ui\\moviecard.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{FB1836B8-CE68-0A5B-E872-7F9BFDB77BD8}|MovieReview.csproj|solutionrelative:frontend\\movie-review-ui\\src\\ui\\moviecard.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB1836B8-CE68-0A5B-E872-7F9BFDB77BD8}|MovieReview.csproj|c:\\users\\vivex\\desktop\\deneme\\moviereview\\frontend\\movie-review-ui\\src\\ui\\moviedialog.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{FB1836B8-CE68-0A5B-E872-7F9BFDB77BD8}|MovieReview.csproj|solutionrelative:frontend\\movie-review-ui\\src\\ui\\moviedialog.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB1836B8-CE68-0A5B-E872-7F9BFDB77BD8}|MovieReview.csproj|c:\\users\\vivex\\desktop\\deneme\\moviereview\\dtos\\commentdtos\\commentresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB1836B8-CE68-0A5B-E872-7F9BFDB77BD8}|MovieReview.csproj|solutionrelative:dtos\\commentdtos\\commentresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB1836B8-CE68-0A5B-E872-7F9BFDB77BD8}|MovieReview.csproj|c:\\users\\vivex\\desktop\\deneme\\moviereview\\dtos\\commentdtos\\commentupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB1836B8-CE68-0A5B-E872-7F9BFDB77BD8}|MovieReview.csproj|solutionrelative:dtos\\commentdtos\\commentupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB1836B8-CE68-0A5B-E872-7F9BFDB77BD8}|MovieReview.csproj|c:\\users\\vivex\\desktop\\deneme\\moviereview\\dtos\\moviedtos\\movierequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB1836B8-CE68-0A5B-E872-7F9BFDB77BD8}|MovieReview.csproj|solutionrelative:dtos\\moviedtos\\movierequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB1836B8-CE68-0A5B-E872-7F9BFDB77BD8}|MovieReview.csproj|c:\\users\\vivex\\desktop\\deneme\\moviereview\\dtos\\moviedtos\\movieresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB1836B8-CE68-0A5B-E872-7F9BFDB77BD8}|MovieReview.csproj|solutionrelative:dtos\\moviedtos\\movieresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB1836B8-CE68-0A5B-E872-7F9BFDB77BD8}|MovieReview.csproj|c:\\users\\vivex\\desktop\\deneme\\moviereview\\dtos\\moviedtos\\movieupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB1836B8-CE68-0A5B-E872-7F9BFDB77BD8}|MovieReview.csproj|solutionrelative:dtos\\moviedtos\\movieupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB1836B8-CE68-0A5B-E872-7F9BFDB77BD8}|MovieReview.csproj|c:\\users\\vivex\\desktop\\deneme\\moviereview\\interfaces\\imovierepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB1836B8-CE68-0A5B-E872-7F9BFDB77BD8}|MovieReview.csproj|solutionrelative:interfaces\\imovierepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB1836B8-CE68-0A5B-E872-7F9BFDB77BD8}|MovieReview.csproj|c:\\users\\vivex\\desktop\\deneme\\moviereview\\mappers\\moviemapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB1836B8-CE68-0A5B-E872-7F9BFDB77BD8}|MovieReview.csproj|solutionrelative:mappers\\moviemapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Comment.cs",
+              "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\deneme\\MovieReview\\Models\\Comment.cs",
+              "RelativeDocumentMoniker": "Models\\Comment.cs",
+              "ToolTip": "C:\\Users\\vivex\\Desktop\\deneme\\MovieReview\\Models\\Comment.cs",
+              "RelativeToolTip": "Models\\Comment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T19:35:29.828Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Movie.cs",
+              "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\deneme\\MovieReview\\Models\\Movie.cs",
+              "RelativeDocumentMoniker": "Models\\Movie.cs",
+              "ToolTip": "C:\\Users\\vivex\\Desktop\\deneme\\MovieReview\\Models\\Movie.cs",
+              "RelativeToolTip": "Models\\Movie.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T19:35:16.652Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CommentMapper.cs",
+              "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\deneme\\MovieReview\\Mappers\\CommentMapper.cs",
+              "RelativeDocumentMoniker": "Mappers\\CommentMapper.cs",
+              "ToolTip": "C:\\Users\\vivex\\Desktop\\deneme\\MovieReview\\Mappers\\CommentMapper.cs",
+              "RelativeToolTip": "Mappers\\CommentMapper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T19:45:19.67Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ICommentRepository.cs",
+              "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\deneme\\MovieReview\\Interfaces\\ICommentRepository.cs",
+              "RelativeDocumentMoniker": "Interfaces\\ICommentRepository.cs",
+              "ToolTip": "C:\\Users\\vivex\\Desktop\\deneme\\MovieReview\\Interfaces\\ICommentRepository.cs",
+              "RelativeToolTip": "Interfaces\\ICommentRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T12:46:26.488Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MovieController.cs",
+              "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\deneme\\MovieReview\\Controllers\\MovieController.cs",
+              "RelativeDocumentMoniker": "Controllers\\MovieController.cs",
+              "ToolTip": "C:\\Users\\vivex\\Desktop\\deneme\\MovieReview\\Controllers\\MovieController.cs",
+              "RelativeToolTip": "Controllers\\MovieController.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAzwD8AAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T20:19:57.766Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CommentController.cs",
+              "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\deneme\\MovieReview\\Controllers\\CommentController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CommentController.cs",
+              "ToolTip": "C:\\Users\\vivex\\Desktop\\deneme\\MovieReview\\Controllers\\CommentController.cs",
+              "RelativeToolTip": "Controllers\\CommentController.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAkwDkAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T20:20:19.115Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CommentRequestDto.cs",
+              "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\deneme\\MovieReview\\Dtos\\CommentDtos\\CommentRequestDto.cs",
+              "RelativeDocumentMoniker": "Dtos\\CommentDtos\\CommentRequestDto.cs",
+              "ToolTip": "C:\\Users\\vivex\\Desktop\\deneme\\MovieReview\\Dtos\\CommentDtos\\CommentRequestDto.cs",
+              "RelativeToolTip": "Dtos\\CommentDtos\\CommentRequestDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T19:44:02.825Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\deneme\\MovieReview\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\vivex\\Desktop\\deneme\\MovieReview\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-12T20:36:43.002Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\deneme\\MovieReview\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\vivex\\Desktop\\deneme\\MovieReview\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAADIAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T19:27:40.152Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ApplicationDBContext.cs",
+              "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\deneme\\MovieReview\\Data\\ApplicationDBContext.cs",
+              "RelativeDocumentMoniker": "Data\\ApplicationDBContext.cs",
+              "ToolTip": "C:\\Users\\vivex\\Desktop\\deneme\\MovieReview\\Data\\ApplicationDBContext.cs",
+              "RelativeToolTip": "Data\\ApplicationDBContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T20:20:55.087Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "MovieDetailsPage.jsx",
+              "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\deneme\\MovieReview\\frontend\\movie-review-ui\\src\\pages\\MovieDetailsPage.jsx",
+              "RelativeDocumentMoniker": "frontend\\movie-review-ui\\src\\pages\\MovieDetailsPage.jsx",
+              "ToolTip": "C:\\Users\\vivex\\Desktop\\deneme\\MovieReview\\frontend\\movie-review-ui\\src\\pages\\MovieDetailsPage.jsx",
+              "RelativeToolTip": "frontend\\movie-review-ui\\src\\pages\\MovieDetailsPage.jsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFYBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2026-02-13T16:33:35.833Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "vite.config.js",
+              "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\deneme\\MovieReview\\frontend\\movie-review-ui\\vite.config.js",
+              "RelativeDocumentMoniker": "frontend\\movie-review-ui\\vite.config.js",
+              "ToolTip": "C:\\Users\\vivex\\Desktop\\deneme\\MovieReview\\frontend\\movie-review-ui\\vite.config.js",
+              "RelativeToolTip": "frontend\\movie-review-ui\\vite.config.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-02-13T21:21:50.384Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "main.jsx",
+              "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\deneme\\MovieReview\\frontend\\movie-review-ui\\src\\main.jsx",
+              "RelativeDocumentMoniker": "frontend\\movie-review-ui\\src\\main.jsx",
+              "ToolTip": "C:\\Users\\vivex\\Desktop\\deneme\\MovieReview\\frontend\\movie-review-ui\\src\\main.jsx",
+              "RelativeToolTip": "frontend\\movie-review-ui\\src\\main.jsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2026-02-13T16:25:12.377Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "App.jsx",
+              "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\deneme\\MovieReview\\frontend\\movie-review-ui\\src\\App.jsx",
+              "RelativeDocumentMoniker": "frontend\\movie-review-ui\\src\\App.jsx",
+              "ToolTip": "C:\\Users\\vivex\\Desktop\\deneme\\MovieReview\\frontend\\movie-review-ui\\src\\App.jsx",
+              "RelativeToolTip": "frontend\\movie-review-ui\\src\\App.jsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2026-02-13T16:25:35.287Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "api.js",
+              "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\deneme\\MovieReview\\frontend\\movie-review-ui\\src\\api\\api.js",
+              "RelativeDocumentMoniker": "frontend\\movie-review-ui\\src\\api\\api.js",
+              "ToolTip": "C:\\Users\\vivex\\Desktop\\deneme\\MovieReview\\frontend\\movie-review-ui\\src\\api\\api.js",
+              "RelativeToolTip": "frontend\\movie-review-ui\\src\\api\\api.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-02-13T16:26:51.89Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "CommentRepository.cs",
+              "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\deneme\\MovieReview\\Repositories\\CommentRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\CommentRepository.cs",
+              "ToolTip": "C:\\Users\\vivex\\Desktop\\deneme\\MovieReview\\Repositories\\CommentRepository.cs",
+              "RelativeToolTip": "Repositories\\CommentRepository.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAcwB0AAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T12:52:50.302Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "MovieRepository.cs",
+              "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\deneme\\MovieReview\\Repositories\\MovieRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\MovieRepository.cs",
+              "ToolTip": "C:\\Users\\vivex\\Desktop\\deneme\\MovieReview\\Repositories\\MovieRepository.cs",
+              "RelativeToolTip": "Repositories\\MovieRepository.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAmwBIAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T11:13:22.364Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "MoviesPage.jsx",
+              "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\deneme\\MovieReview\\frontend\\movie-review-ui\\src\\pages\\MoviesPage.jsx",
+              "RelativeDocumentMoniker": "frontend\\movie-review-ui\\src\\pages\\MoviesPage.jsx",
+              "ToolTip": "C:\\Users\\vivex\\Desktop\\deneme\\MovieReview\\frontend\\movie-review-ui\\src\\pages\\MoviesPage.jsx",
+              "RelativeToolTip": "frontend\\movie-review-ui\\src\\pages\\MoviesPage.jsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAALEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2026-02-13T16:31:47.346Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "MovieCard.jsx",
+              "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\deneme\\MovieReview\\frontend\\movie-review-ui\\src\\ui\\MovieCard.jsx",
+              "RelativeDocumentMoniker": "frontend\\movie-review-ui\\src\\ui\\MovieCard.jsx",
+              "ToolTip": "C:\\Users\\vivex\\Desktop\\deneme\\MovieReview\\frontend\\movie-review-ui\\src\\ui\\MovieCard.jsx",
+              "RelativeToolTip": "frontend\\movie-review-ui\\src\\ui\\MovieCard.jsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2026-02-13T16:32:30.566Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "MovieDialog.jsx",
+              "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\deneme\\MovieReview\\frontend\\movie-review-ui\\src\\ui\\MovieDialog.jsx",
+              "RelativeDocumentMoniker": "frontend\\movie-review-ui\\src\\ui\\MovieDialog.jsx",
+              "ToolTip": "C:\\Users\\vivex\\Desktop\\deneme\\MovieReview\\frontend\\movie-review-ui\\src\\ui\\MovieDialog.jsx",
+              "RelativeToolTip": "frontend\\movie-review-ui\\src\\ui\\MovieDialog.jsx",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAAwCUAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2026-02-13T16:33:12.925Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "CommentDialog.jsx",
+              "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\deneme\\MovieReview\\frontend\\movie-review-ui\\src\\ui\\CommentDialog.jsx",
+              "RelativeDocumentMoniker": "frontend\\movie-review-ui\\src\\ui\\CommentDialog.jsx",
+              "ToolTip": "C:\\Users\\vivex\\Desktop\\deneme\\MovieReview\\frontend\\movie-review-ui\\src\\ui\\CommentDialog.jsx",
+              "RelativeToolTip": "frontend\\movie-review-ui\\src\\ui\\CommentDialog.jsx",
+              "ViewState": "AgIAAFkAAAAAAAAAAAAAAIcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2026-02-13T16:34:06.046Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "CinematicBackground.jsx",
+              "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\deneme\\MovieReview\\frontend\\movie-review-ui\\src\\ui\\CinematicBackground.jsx",
+              "RelativeDocumentMoniker": "frontend\\movie-review-ui\\src\\ui\\CinematicBackground.jsx",
+              "ToolTip": "C:\\Users\\vivex\\Desktop\\deneme\\MovieReview\\frontend\\movie-review-ui\\src\\ui\\CinematicBackground.jsx",
+              "RelativeToolTip": "frontend\\movie-review-ui\\src\\ui\\CinematicBackground.jsx",
+              "ViewState": "AgIAAEkAAAAAAAAAAAAAAHcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2026-02-13T16:55:04.259Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "IMovieRepository.cs",
+              "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\deneme\\MovieReview\\Interfaces\\IMovieRepository.cs",
+              "RelativeDocumentMoniker": "Interfaces\\IMovieRepository.cs",
+              "ToolTip": "C:\\Users\\vivex\\Desktop\\deneme\\MovieReview\\Interfaces\\IMovieRepository.cs",
+              "RelativeToolTip": "Interfaces\\IMovieRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T10:50:08.251Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "MovieUpdateDto.cs",
+              "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\deneme\\MovieReview\\Dtos\\MovieDtos\\MovieUpdateDto.cs",
+              "RelativeDocumentMoniker": "Dtos\\MovieDtos\\MovieUpdateDto.cs",
+              "ToolTip": "C:\\Users\\vivex\\Desktop\\deneme\\MovieReview\\Dtos\\MovieDtos\\MovieUpdateDto.cs",
+              "RelativeToolTip": "Dtos\\MovieDtos\\MovieUpdateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T19:54:08.075Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "CommentUpdateDto.cs",
+              "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\deneme\\MovieReview\\Dtos\\CommentDtos\\CommentUpdateDto.cs",
+              "RelativeDocumentMoniker": "Dtos\\CommentDtos\\CommentUpdateDto.cs",
+              "ToolTip": "C:\\Users\\vivex\\Desktop\\deneme\\MovieReview\\Dtos\\CommentDtos\\CommentUpdateDto.cs",
+              "RelativeToolTip": "Dtos\\CommentDtos\\CommentUpdateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T19:53:55.018Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "MovieMapper.cs",
+              "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\deneme\\MovieReview\\Mappers\\MovieMapper.cs",
+              "RelativeDocumentMoniker": "Mappers\\MovieMapper.cs",
+              "ToolTip": "C:\\Users\\vivex\\Desktop\\deneme\\MovieReview\\Mappers\\MovieMapper.cs",
+              "RelativeToolTip": "Mappers\\MovieMapper.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwCMAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T19:45:08.247Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "CommentResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\deneme\\MovieReview\\Dtos\\CommentDtos\\CommentResponseDto.cs",
+              "RelativeDocumentMoniker": "Dtos\\CommentDtos\\CommentResponseDto.cs",
+              "ToolTip": "C:\\Users\\vivex\\Desktop\\deneme\\MovieReview\\Dtos\\CommentDtos\\CommentResponseDto.cs",
+              "RelativeToolTip": "Dtos\\CommentDtos\\CommentResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T19:44:13.9Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "MovieResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\deneme\\MovieReview\\Dtos\\MovieDtos\\MovieResponseDto.cs",
+              "RelativeDocumentMoniker": "Dtos\\MovieDtos\\MovieResponseDto.cs",
+              "ToolTip": "C:\\Users\\vivex\\Desktop\\deneme\\MovieReview\\Dtos\\MovieDtos\\MovieResponseDto.cs",
+              "RelativeToolTip": "Dtos\\MovieDtos\\MovieResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T19:43:07.663Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "MovieRequestDto.cs",
+              "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\deneme\\MovieReview\\Dtos\\MovieDtos\\MovieRequestDto.cs",
+              "RelativeDocumentMoniker": "Dtos\\MovieDtos\\MovieRequestDto.cs",
+              "ToolTip": "C:\\Users\\vivex\\Desktop\\deneme\\MovieReview\\Dtos\\MovieDtos\\MovieRequestDto.cs",
+              "RelativeToolTip": "Dtos\\MovieDtos\\MovieRequestDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T19:42:54.864Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
